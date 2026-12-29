@@ -4,6 +4,8 @@
 
 Famousda is our class website, made to keep our high school memories in one place.
 
+<p align="center"><img src="banner-game.svg" alt="Famousda Slide Puzzle" width="100%"></p>
+
 ## <img src="assets/pages.svg" width="22" alt=""> What's inside
 
 | Section | Content |
