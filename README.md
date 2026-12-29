@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Famousda, high school memories" width="100%"></p>
+<p align="center"><img src="./banner.svg" alt="Famousda, high school memories" width="100%"></p>
 
 ## <img src="assets/about.svg" width="22" alt=""> About
 
