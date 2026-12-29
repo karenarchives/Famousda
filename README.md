@@ -56,5 +56,4 @@ Famousda/
 
 ## <img src="assets/credit.svg" width="22" alt=""> Credits
 
-- Original creator: [vertusoutempest250-png](https://github.com/vertusoutempest250-png)
 - Maintained by: [karenarchives](https://github.com/karenarchives)
